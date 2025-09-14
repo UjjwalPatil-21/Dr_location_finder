@@ -1,0 +1,167 @@
+[
+    {
+        "Name": "Dr. Anjali Sharma",
+        "Clinic": "Mumbai Physiotherapy Clinic",
+        "Latitude": 19.0760,
+        "Longitude": 72.8777,
+        "Address": "123, Linking Road, Bandra, Mumbai",
+        "Contact": "9876543210",
+        "Rating": 4.5,
+        "Experience": 10,
+        "Specialization": "Orthopedic"
+    },
+    {
+        "Name": "Dr. Rahul Verma",
+        "Clinic": "HealWell Physiotherapy",
+        "Latitude": 19.1023,
+        "Longitude": 72.8519,
+        "Address": "456, SV Road, Andheri, Mumbai",
+        "Contact": "9876543211",
+        "Rating": 4.8,
+        "Experience": 12,
+        "Specialization": "Sports"
+    },
+    {
+        "Name": "Dr. Priya Singh",
+        "Clinic": "ActiveLife Physiotherapy",
+        "Latitude": 19.0213,
+        "Longitude": 72.8424,
+        "Address": "789, Dadar East, Mumbai",
+        "Contact": "9876543212",
+        "Rating": 4.2,
+        "Experience": 8,
+        "Specialization": "Neurological"
+    },
+    {
+        "Name": "Dr. Sameer Khan",
+        "Clinic": "PhysioCare Center",
+        "Latitude": 19.2288,
+        "Longitude": 72.8540,
+        "Address": "101, Borivali West, Mumbai",
+        "Contact": "9876543213",
+        "Rating": 4.9,
+        "Experience": 15,
+        "Specialization": "Pediatric"
+    },
+    {
+        "Name": "Dr. Sneha Patel",
+        "Clinic": "Wellness Physiotherapy",
+        "Latitude": 19.0728,
+        "Longitude": 72.8826,
+        "Address": "202, Kurla, Mumbai",
+        "Contact": "9876543214",
+        "Rating": 4.6,
+        "Experience": 9,
+        "Specialization": "Geriatric"
+    },
+    {
+        "Name": "Dr. Arjun Kapoor",
+        "Clinic": "Fit & Flex Physiotherapy",
+        "Latitude": 19.1363,
+        "Longitude": 72.8275,
+        "Address": "303, Juhu, Mumbai",
+        "Contact": "9876543215",
+        "Rating": 4.7,
+        "Experience": 11,
+        "Specialization": "Sports"
+    },
+    {
+        "Name": "Dr. Meera Desai",
+        "Clinic": "Pain Relief Clinic",
+        "Latitude": 18.9220,
+        "Longitude": 72.8311,
+        "Address": "404, Colaba, Mumbai",
+        "Contact": "9876543216",
+        "Rating": 4.4,
+        "Experience": 7,
+        "Specialization": "Orthopedic"
+    },
+    {
+        "Name": "Dr. Vikram Rathod",
+        "Clinic": "MoveWell Physiotherapy",
+        "Latitude": 19.0596,
+        "Longitude": 72.8405,
+        "Address": "505, Mahim, Mumbai",
+        "Contact": "9876543217",
+        "Rating": 4.3,
+        "Experience": 6,
+        "Specialization": "Neurological"
+    },
+    {
+        "Name": "Dr. Sunita Gupta",
+        "Clinic": "Rehab Point",
+        "Latitude": 19.1764,
+        "Longitude": 72.8485,
+        "Address": "606, Goregaon, Mumbai",
+        "Contact": "9876543218",
+        "Rating": 4.8,
+        "Experience": 14,
+        "Specialization": "Orthopedic"
+    },
+    {
+        "Name": "Dr. Rohan Joshi",
+        "Clinic": "ProHealth Physiotherapy",
+        "Latitude": 19.0213,
+        "Longitude": 72.8424,
+        "Address": "707, Dadar West, Mumbai",
+        "Contact": "9876543219",
+        "Rating": 4.5,
+        "Experience": 9,
+        "Specialization": "Sports"
+    },
+    {
+        "Name": "Dr. Aisha Sheikh",
+        "Clinic": "Cure & Care Physiotherapy",
+        "Latitude": 19.0760,
+        "Longitude": 72.8777,
+        "Address": "808, Bandra, Mumbai",
+        "Contact": "9876543220",
+        "Rating": 4.6,
+        "Experience": 10,
+        "Specialization": "Pediatric"
+    },
+    {
+        "Name": "Dr. Karan Malhotra",
+        "Clinic": "City Physiotherapy",
+        "Latitude": 19.1023,
+        "Longitude": 72.8519,
+        "Address": "909, Andheri, Mumbai",
+        "Contact": "9876543221",
+        "Rating": 4.7,
+        "Experience": 13,
+        "Specialization": "Geriatric"
+    },
+    {
+        "Name": "Dr. Fatima Ahmed",
+        "Clinic": "Revive Physiotherapy",
+        "Latitude": 19.2288,
+        "Longitude": 72.8540,
+        "Address": "111, Borivali East, Mumbai",
+        "Contact": "9876543222",
+        "Rating": 4.9,
+        "Experience": 16,
+        "Specialization": "Orthopedic"
+    },
+    {
+        "Name": "Dr. Aditya Rao",
+        "Clinic": "FlexFit Clinic",
+        "Latitude": 19.0728,
+        "Longitude": 72.8826,
+        "Address": "212, Kurla West, Mumbai",
+        "Contact": "9876543223",
+        "Rating": 4.4,
+        "Experience": 8,
+        "Specialization": "Sports"
+    },
+    {
+        "Name": "Dr. Divya Reddy",
+        "Clinic": "OrthoCare Physiotherapy",
+        "Latitude": 19.1363,
+        "Longitude": 72.8275,
+        "Address": "313, Juhu, Mumbai",
+        "Contact": "9876543224",
+        "Rating": 4.5,
+        "Experience": 9,
+        "Specialization": "Orthopedic"
+    }
+]

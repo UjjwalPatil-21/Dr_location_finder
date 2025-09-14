@@ -1,0 +1,44 @@
+{
+    "faqs": [
+        {
+            "question": "What can I do for neck pain?",
+            "answer": "Try gentle neck stretches and apply a warm compress for 10 minutes."
+        },
+        {
+            "question": "Any tips for lower back pain?",
+            "answer": "Do light stretches, avoid heavy lifting, and maintain good posture."
+        },
+        {
+            "question": "How can I relieve knee pain?",
+            "answer": "Rest your knee, apply ice for 15-20 minutes, and elevate your leg."
+        },
+        {
+            "question": "What are some good exercises for shoulder pain?",
+            "answer": "Pendulum swings and wall push-ups can help. Start gently."
+        },
+        {
+            "question": "How do I improve my posture?",
+            "answer": "Be mindful of your posture throughout the day. Sit up straight and avoid slouching."
+        },
+        {
+            "question": "What is the best way to stretch my hamstrings?",
+            "answer": "Sit on the floor with your legs straight out in front of you. Gently lean forward until you feel a stretch."
+        },
+        {
+            "question": "How often should I stretch?",
+            "answer": "It's best to stretch daily, or at least a few times a week."
+        },
+        {
+            "question": "What is physiotherapy?",
+            "answer": "Physiotherapy is a healthcare profession that helps people to restore, maintain, and maximize their strength, function, movement, and overall well-being."
+        },
+        {
+            "question": "Do I need a referral to see a physiotherapist?",
+            "answer": "In most cases, you do not need a doctor's referral to see a physiotherapist."
+        },
+        {
+            "question": "What should I wear to my physiotherapy appointment?",
+            "answer": "Wear comfortable clothing that allows you to move freely."
+        }
+    ]
+}

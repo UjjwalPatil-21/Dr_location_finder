@@ -1,9 +1,10 @@
 .exercise-card {
-    background-color: #ffffff;
-    border: 1px solid #e0e0e0;
+    background-color: white;
+    border: 1px solid var(--light-gray);
     border-radius: 8px;
     padding: 16px;
     max-width: 300px;
+    color: var(--dark-gray);
 }
 
 .exercise-card img {
@@ -15,20 +16,22 @@
     margin-top: 12px;
     margin-bottom: 8px;
     font-size: 16px;
+    color: var(--primary-color);
 }
 
 .exercise-card p {
     font-size: 14px;
-    color: #666666;
+    color: var(--dark-gray);
     margin-bottom: 12px;
 }
 
 .exercise-card button {
-    background-color: #007bff;
-    color: white;
+    background-color: var(--accent-color);
+    color: var(--dark-gray);
     border: none;
     border-radius: 5px;
     padding: 8px 12px;
     cursor: pointer;
     width: 100%;
+    font-weight: 500;
 }

@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet';
 import 'leaflet/dist/leaflet.css';
+import './App.css';
 import L from 'leaflet';
 import Chatbot from './Chatbot';
 
@@ -11,6 +12,24 @@ L.Icon.Default.mergeOptions({
   iconUrl: require('leaflet/dist/images/marker-icon.png'),
   shadowUrl: require('leaflet/dist/images/marker-shadow.png'),
 });
+
+const specializationColors = {
+  Orthopedic: '#4285F4', // Blue
+  Sports: '#34A853', // Green
+  Neurological: '#FBBC05', // Orange
+  Pediatric: '#EA4335', // Red
+  Geriatric: '#9C27B0', // Purple
+};
+
+const getIcon = (specialization) => {
+  const color = specializationColors[specialization] || '#757575'; // Default gray
+  return L.divIcon({
+    html: `<svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10" fill="${color}" stroke="white" stroke-width="2"/></svg>`,
+    className: 'custom-div-icon',
+    iconSize: [24, 24],
+    iconAnchor: [12, 12],
+  });
+};
 
 function App() {
   const [physiotherapists, setPhysiotherapists] = useState([]);
@@ -109,31 +128,29 @@ function App() {
 
   return (
     <div>
-      <div style={{ position: 'absolute', top: 10, left: 50, zIndex: 1000, background: 'var(--background-color)', padding: '10px', borderRadius: '5px', display: 'flex', gap: '10px' }}>
+      <div className="filter-controls">
         <input
           type="text"
           placeholder="Filter by specialization"
           value={specialization}
           onChange={e => setSpecialization(e.target.value)}
-          style={{ padding: '5px' }}
         />
         <input
           type="text"
           placeholder="Filter by area"
           value={area}
           onChange={e => setArea(e.target.value)}
-          style={{ padding: '5px' }}
         />
-        <select value={rating} onChange={e => setRating(parseFloat(e.target.value))} style={{ padding: '5px' }}>
+        <select value={rating} onChange={e => setRating(parseFloat(e.target.value))}>
           <option value="0">Filter by rating</option>
           <option value="4">4+ stars</option>
           <option value="4.5">4.5+ stars</option>
           <option value="4.8">4.8+ stars</option>
         </select>
-        <button onClick={findNearest} style={{ padding: '10px', background: 'var(--button-background-color)', color: 'var(--button-text-color)', border: '1px solid #ccc', borderRadius: '5px' }}>
+        <button onClick={findNearest}>
           Find Nearest
         </button>
-        <button onClick={toggleTheme} style={{ padding: '10px', background: 'var(--button-background-color)', color: 'var(--button-text-color)', border: '1px solid #ccc', borderRadius: '5px' }}>
+        <button onClick={toggleTheme}>
           {theme === 'light' ? 'Dark' : 'Light'} Mode
         </button>
       </div>
@@ -146,6 +163,7 @@ function App() {
           <Marker
             key={physio.Name}
             position={[physio.Latitude, physio.Longitude]}
+            icon={getIcon(physio.Specialization)}
             ref={el => markersRef.current[physio.Name] = el}
           >
             <Popup>

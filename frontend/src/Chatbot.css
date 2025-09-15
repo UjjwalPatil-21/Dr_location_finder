@@ -4,13 +4,14 @@
     right: 20px;
     width: 60px;
     height: 60px;
-    background-color: #007bff;
+    background-color: var(--primary-color);
     border-radius: 50%;
     display: flex;
     justify-content: center;
     align-items: center;
     cursor: pointer;
     z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
 }
 
 .chatbot-avatar img {
@@ -24,17 +25,19 @@
     right: 20px;
     width: 350px;
     height: 500px;
-    background-color: white;
+    background-color: var(--background-color);
     border-radius: 10px;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
     display: flex;
     flex-direction: column;
     z-index: 1000;
+    border: 1px solid var(--light-gray);
 }
 
 .chat-header {
-    padding: 10px;
-    background-color: #f1f1f1;
+    padding: 15px;
+    background-color: var(--primary-color);
+    color: white;
     border-top-left-radius: 10px;
     border-top-right-radius: 10px;
     display: flex;
@@ -47,6 +50,7 @@
     border: none;
     font-size: 16px;
     cursor: pointer;
+    color: white;
 }
 
 .status-indicator {
@@ -82,14 +86,14 @@
 }
 
 .chat-message.user {
-    background-color: #007bff;
+    background-color: var(--primary-color);
     color: white;
     align-self: flex-end;
 }
 
 .chat-message.bot {
-    background-color: #f1f1f1;
-    color: black;
+    background-color: var(--light-gray);
+    color: var(--dark-gray);
     align-self: flex-start;
 }
 
@@ -99,11 +103,13 @@
     cursor: pointer;
     margin-left: 10px;
     font-size: 16px;
+    color: var(--text-color);
 }
 
 .chat-footer {
     padding: 10px;
-    background-color: #f1f1f1;
+    background-color: var(--background-color);
+    border-top: 1px solid var(--light-gray);
     border-bottom-left-radius: 10px;
     border-bottom-right-radius: 10px;
     display: flex;
@@ -113,20 +119,24 @@
 .chat-footer input {
     flex-grow: 1;
     border: 1px solid #ccc;
-    border-radius: 5px;
-    padding: 8px;
+    border-radius: 20px;
+    padding: 10px 15px;
 }
 
 .chat-footer button {
-    background-color: #007bff;
+    background-color: var(--primary-color);
     color: white;
     border: none;
-    border-radius: 5px;
-    padding: 8px 12px;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
     margin-left: 10px;
     cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .chat-footer button.listening {
-    background-color: #dc3545;
+    background-color: var(--accent-color);
 }
